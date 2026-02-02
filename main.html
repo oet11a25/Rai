@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>RGB Gallery</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* 🌈 АНИМИРОВАННЫЙ RGB ФОН */
+        body {
+            background: linear-gradient(270deg, #ff0000, #00ff00, #00ffff, #ff00ff, #ff0000);
+            background-size: 1000% 1000%;
+            animation: bgRGB 20s ease infinite;
+        }
+
+        @keyframes bgRGB {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* 🔥 RGB НЕОН ДЛЯ ФОТО */
+        @keyframes rgbNeon {
+            0% {
+                box-shadow:
+                    0 0 20px #ff0000,
+                    0 0 40px #ff0000,
+                    0 0 80px #ff0000;
+            }
+            25% {
+                box-shadow:
+                    0 0 20px #00ff00,
+                    0 0 40px #00ff00,
+                    0 0 80px #00ff00;
+            }
+            50% {
+                box-shadow:
+                    0 0 20px #00ffff,
+                    0 0 40px #00ffff,
+                    0 0 80px #00ffff;
+            }
+            75% {
+                box-shadow:
+                    0 0 20px #ff00ff,
+                    0 0 40px #ff00ff,
+                    0 0 80px #ff00ff;
+            }
+            100% {
+                box-shadow:
+                    0 0 20px #ff0000,
+                    0 0 40px #ff0000,
+                    0 0 80px #ff0000;
+            }
+        }
+
+        .rgb-photo {
+            animation: rgbNeon 3s infinite linear;
+        }
+
+        /* ⚡ НЕОНОВЫЕ ССЫЛКИ */
+        .neon-link {
+            color: white;
+            text-shadow: 0 0 5px #fff, 0 0 10px #00ffff, 0 0 20px #00ffff;
+            transition: 0.3s;
+        }
+
+        .neon-link:hover {
+            text-shadow: 0 0 10px #ff00ff, 0 0 30px #ff00ff;
+            transform: scale(1.1);
+        }
+
+        /* 🖤 СТЕКЛЯННЫЕ БЛОКИ */
+        .glass {
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+        }
+    </style>
+</head>
+
+<body class="text-white min-h-screen">
+
+    <!-- 🔥 NAVBAR -->
+    <nav class="glass mx-6 mt-6 p-4 shadow-xl">
+        <div class="flex gap-8 justify-center text-lg font-bold">
+            <a href="info.html" class="neon-link">Informatika</a>
+            <a href="gallery.html" class="neon-link">Gallery</a>
+            <a href="form.html" class="neon-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- 💣 CONTENT -->
+    <main class="max-w-5xl mx-auto p-8">
+
+        <h1 class="text-5xl font-extrabold text-center mb-10 drop-shadow-lg">
+            🌈 RGB GALAXY GALLERY
+        </h1>
+
+        <!-- 🔮 LIST -->
+        <ol class="glass p-6 mb-10 text-xl space-y-2">
+            <li>⚡ Элемент 1</li>
+            <li>🔥 Элемент 2</li>
+            <li>🌈 Элемент 3</li>
+            <li>💎 Элемент 4</li>
+            <li>🚀 Элемент 5</li>
+        </ol>
+
+        <!-- 🧨 PHOTO -->
+        <div class="flex justify-center">
+            <img 
+                src="img/kara.jpg"
+                alt="Фото"
+                class="rounded-3xl max-w-full h-auto rgb-photo"
+            >
+        </div>
+
+    </main>
+
+</body>
+</html>
